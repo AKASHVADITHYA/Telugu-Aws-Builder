@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Telugu AWS Guru - Learn Cloud in Your Own Language</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="card" id="startScreen">
+<h1>🎓 Telugu AWS Guru</h1>
+<p class="sub"><b>100 Questions. 1 Certificate. Learn AWS in Telugu.</b><br>Test Conducted By: Telugu AWS Guru<br>Organized By: AWS Builder Center Community<br>Central Job Exam Pattern • Certificate Included 🏆</p>
+<input id="studentName" placeholder="Nee Peru Enter Chey (Ex: V. Akash)">
+<button class="btn" onclick="startTest()">▶ Start Test</button>
+</div>
+
+<div class="card hidden" id="quizScreen">
+<h1>☁️ Telugu AWS Guru</h1>
+<p class="sub" id="welcome"></p>
+<div class="top"><span id="qno"></span><span id="score"></span></div>
+<div class="progress"><div class="bar" id="bar"></div></div>
+<div id="question"></div>
+<div id="options"></div>
+<div id="result"></div>
+<div class="btns">
+<button class="btn" onclick="prevQ()">⬅ Previous</button>
+<button class="btn" onclick="nextQ()" id="nextBtn">Next ➡</button>
+</div>
+</div>
+
+<div class="card hidden" id="certScreen">
+<div class="certificate">
+<h3>🏅 TELUGU AWS GURU 🏅</h3>
+<p class="small">Learn Cloud in Your Own Language</p>
+<h2>CERTIFICATE OF COMPLETION</h2>
+<p class="small">This is to proudly certify that</p>
+<div class="name" id="certName">V. Akash</div>
+<p class="small">has successfully completed the<br><b>AWS 100 Questions Test</b><br>with a score of <b id="certScore"></b><br>on <b id="certDate"></b></p>
+<div class="stamp"><span>★ AWS ★</span><span class="big">BUILDER</span><span>Center</span><span>Community</span><span>Telugu Students</span></div>
+<p class="small"><b>Test Conducted By:</b> Telugu AWS Guru<br><b>Organized By:</b> AWS Builder Center Community<br><b>Certificate ID:</b> <span id="certId"></span></p>
+<div class="sign">
+<div class="sign-box"><div class="signature">Exam Controller</div><div class="sign-line"><b>Exam Controller</b><br>AWS Builder Community</div></div>
+<div class="sign-box"><div class="signature">V. Akash</div><div class="sign-line"><b>V. Akash</b><br>Founder, Telugu AWS Guru</div></div>
+</div>
+</div>
+<br>
+<button class="btn no-print" onclick="window.print()">⬇ Download / Print Certificate</button>
+<br><br>
+<button class="btn no-print" onclick="location.reload()">🔄 Test Malli Rayi</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
